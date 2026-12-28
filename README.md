@@ -161,7 +161,6 @@ const samanwit = {
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7c3aed&height=120&section=footer" width="100%" />
 </div>
 
-<!--
 ## 🐍 Contribution Snake
 1. Create `swaggy04/swaggy04` repo (if not already) with this README.md.
 2. Add `.github/workflows/snake.yml` from https://github.com/Platane/snk
@@ -174,4 +173,3 @@ const samanwit = {
     <img alt="github-snake" src="https://raw.githubusercontent.com/swaggy04/swaggy04/output/github-snake-dark.svg" width="98%" />
   </picture>
 </div>
--->
