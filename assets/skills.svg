@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="371" viewBox="0 0 800 371">
+  <style>
+    text { font-family: ui-monospace, "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace; }
+    @keyframes blink { 0%,49% { opacity: 1 } 50%,100% { opacity: 0 } }
+    .cursor { animation: blink 1s steps(1) infinite }
+    @keyframes tchip0 { 0%,0% { opacity: 0 } 2%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip1 { 0%,1% { opacity: 0 } 3%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip2 { 0%,2% { opacity: 0 } 4%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip3 { 0%,3% { opacity: 0 } 5%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip4 { 0%,4% { opacity: 0 } 6%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip5 { 0%,5% { opacity: 0 } 7%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip6 { 0%,5% { opacity: 0 } 7%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip7 { 0%,6% { opacity: 0 } 8%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip8 { 0%,7% { opacity: 0 } 9%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip9 { 0%,8% { opacity: 0 } 10%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip10 { 0%,9% { opacity: 0 } 11%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip11 { 0%,10% { opacity: 0 } 12%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip12 { 0%,11% { opacity: 0 } 13%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip13 { 0%,12% { opacity: 0 } 14%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip14 { 0%,13% { opacity: 0 } 15%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip15 { 0%,14% { opacity: 0 } 16%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip16 { 0%,15% { opacity: 0 } 17%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip17 { 0%,15% { opacity: 0 } 17%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip18 { 0%,16% { opacity: 0 } 18%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip19 { 0%,17% { opacity: 0 } 19%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip20 { 0%,18% { opacity: 0 } 20%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip21 { 0%,19% { opacity: 0 } 21%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip22 { 0%,20% { opacity: 0 } 22%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip23 { 0%,21% { opacity: 0 } 23%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip24 { 0%,22% { opacity: 0 } 24%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip25 { 0%,23% { opacity: 0 } 25%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip26 { 0%,24% { opacity: 0 } 26%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip27 { 0%,25% { opacity: 0 } 27%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip28 { 0%,25% { opacity: 0 } 27%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip29 { 0%,26% { opacity: 0 } 28%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip30 { 0%,27% { opacity: 0 } 29%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip31 { 0%,28% { opacity: 0 } 30%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip32 { 0%,29% { opacity: 0 } 31%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    @keyframes tchip33 { 0%,30% { opacity: 0 } 32%,92% { opacity: 1 } 97%,100% { opacity: 0 } }
+    .tchip0 { animation: tchip0 12s ease-out infinite; }
+    .tchip1 { animation: tchip1 12s ease-out infinite; }
+    .tchip2 { animation: tchip2 12s ease-out infinite; }
+    .tchip3 { animation: tchip3 12s ease-out infinite; }
+    .tchip4 { animation: tchip4 12s ease-out infinite; }
+    .tchip5 { animation: tchip5 12s ease-out infinite; }
+    .tchip6 { animation: tchip6 12s ease-out infinite; }
+    .tchip7 { animation: tchip7 12s ease-out infinite; }
+    .tchip8 { animation: tchip8 12s ease-out infinite; }
+    .tchip9 { animation: tchip9 12s ease-out infinite; }
+    .tchip10 { animation: tchip10 12s ease-out infinite; }
+    .tchip11 { animation: tchip11 12s ease-out infinite; }
+    .tchip12 { animation: tchip12 12s ease-out infinite; }
+    .tchip13 { animation: tchip13 12s ease-out infinite; }
+    .tchip14 { animation: tchip14 12s ease-out infinite; }
+    .tchip15 { animation: tchip15 12s ease-out infinite; }
+    .tchip16 { animation: tchip16 12s ease-out infinite; }
+    .tchip17 { animation: tchip17 12s ease-out infinite; }
+    .tchip18 { animation: tchip18 12s ease-out infinite; }
+    .tchip19 { animation: tchip19 12s ease-out infinite; }
+    .tchip20 { animation: tchip20 12s ease-out infinite; }
+    .tchip21 { animation: tchip21 12s ease-out infinite; }
+    .tchip22 { animation: tchip22 12s ease-out infinite; }
+    .tchip23 { animation: tchip23 12s ease-out infinite; }
+    .tchip24 { animation: tchip24 12s ease-out infinite; }
+    .tchip25 { animation: tchip25 12s ease-out infinite; }
+    .tchip26 { animation: tchip26 12s ease-out infinite; }
+    .tchip27 { animation: tchip27 12s ease-out infinite; }
+    .tchip28 { animation: tchip28 12s ease-out infinite; }
+    .tchip29 { animation: tchip29 12s ease-out infinite; }
+    .tchip30 { animation: tchip30 12s ease-out infinite; }
+    .tchip31 { animation: tchip31 12s ease-out infinite; }
+    .tchip32 { animation: tchip32 12s ease-out infinite; }
+    .tchip33 { animation: tchip33 12s ease-out infinite; }
+  </style>
+  <rect width="100%" height="100%" fill="#0a0a0b" rx="14" ry="14"/>
+  <g opacity="0.5">
+    <circle cx="24" cy="24" r="6" fill="#ff5f57"/>
+    <circle cx="44" cy="24" r="6" fill="#febc2e"/>
+    <circle cx="64" cy="24" r="6" fill="#28c840"/>
+  </g>
+  <text x="400" y="28" fill="#5a5a64" font-family="ui-monospace, monospace" font-size="11" text-anchor="middle">~/skills</text>
+  <line x1="0" y1="28" x2="800" y2="28" stroke="#5a5a64" stroke-width="0.5" stroke-opacity="0.4"/>
+  <text x="40" y="76.5" fill="#4ade80" font-size="14" dominant-baseline="middle">$</text>
+  <text x="62" y="76.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">which --skills</text>
+  <text x="40" y="99.5" fill="#4ade80" font-size="14" dominant-baseline="middle">→</text>
+  <text x="62" y="99.5" fill="#5a5a64" font-size="14" dominant-baseline="middle">34 matches</text>
+  <text class="tchip0" x="62" y="138.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ TypeScript ]</text>
+  <text class="tchip1" x="188" y="138.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ JavaScript ]</text>
+  <text class="tchip2" x="314" y="138.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ Go ]</text>
+  <text class="tchip3" x="372" y="138.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ Java ]</text>
+  <text class="tchip4" x="447" y="138.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ C ]</text>
+  <text class="tchip5" x="497" y="138.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ React ]</text>
+  <text class="tchip6" x="581" y="138.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ Next.js ]</text>
+  <text class="tchip7" x="62" y="173.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ React Router ]</text>
+  <text class="tchip8" x="204" y="173.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ React Query ]</text>
+  <text class="tchip9" x="338" y="173.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ React Hook Form ]</text>
+  <text class="tchip10" x="506" y="173.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ Redux ]</text>
+  <text class="tchip11" x="590" y="173.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ Node.js ]</text>
+  <text class="tchip12" x="62" y="208.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ Express ]</text>
+  <text class="tchip13" x="162" y="208.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ tRPC ]</text>
+  <text class="tchip14" x="237" y="208.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ Socket.io ]</text>
+  <text class="tchip15" x="354" y="208.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ JWT ]</text>
+  <text class="tchip16" x="421" y="208.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ Nodemon ]</text>
+  <text class="tchip17" x="521" y="208.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ PostgreSQL ]</text>
+  <text class="tchip18" x="647" y="208.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ MySQL ]</text>
+  <text class="tchip19" x="62" y="243.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ MongoDB ]</text>
+  <text class="tchip20" x="162" y="243.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ Prisma ]</text>
+  <text class="tchip21" x="254" y="243.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ Docker ]</text>
+  <text class="tchip22" x="346" y="243.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ AWS ]</text>
+  <text class="tchip23" x="413" y="243.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ Vercel ]</text>
+  <text class="tchip24" x="505" y="243.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ Netlify ]</text>
+  <text class="tchip25" x="605" y="243.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ GitHub Actions ]</text>
+  <text class="tchip26" x="62" y="278.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ Git ]</text>
+  <text class="tchip27" x="129" y="278.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ GitHub ]</text>
+  <text class="tchip28" x="221" y="278.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ GitLab ]</text>
+  <text class="tchip29" x="313" y="278.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ Postman ]</text>
+  <text class="tchip30" x="413" y="278.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ PNPM ]</text>
+  <text class="tchip31" x="488" y="278.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ Figma ]</text>
+  <text class="tchip32" x="572" y="278.5" fill="#4ade80" font-size="14" dominant-baseline="middle">[ Framer ]</text>
+  <text class="tchip33" x="664" y="278.5" fill="#e7e7ea" font-size="14" dominant-baseline="middle">[ Canva ]</text>
+  <text x="40" y="332.5" fill="#4ade80" font-size="14" dominant-baseline="middle">$</text>
+  <rect class="cursor" x="62" y="324" width="8" height="15" fill="#e7e7ea"/>
+</svg>
