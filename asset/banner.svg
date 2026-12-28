@@ -1,35 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#05070d"/>
-      <stop offset="0.55" stop-color="#070d1a"/>
-      <stop offset="1" stop-color="#0b1226"/>
-    </linearGradient>
-    <linearGradient id="titlebar" x1="40" y1="30" x2="1160" y2="66" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#101827"/>
-      <stop offset="1" stop-color="#0d1525"/>
-    </linearGradient>
-    <linearGradient id="winStroke" x1="40" y1="30" x2="1160" y2="300" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#2bd4ff"/>
-      <stop offset="0.5" stop-color="#2a3550"/>
-      <stop offset="1" stop-color="#a78bfa"/>
-    </linearGradient>
-    <radialGradient id="ambient" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#00d4ff" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#00d4ff" stop-opacity="0"/>
-    </radialGradient>
     <pattern id="bgGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" stroke="#101c38" stroke-width="1" opacity="0.6"/>
-    </pattern>
-    <pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#ffffff" opacity="0.035"/>
+      <path d="M 40 0 L 0 0 0 40" stroke="#0f0f0f" stroke-width="1"/>
     </pattern>
     <clipPath id="winClip">
       <rect x="40" y="30" width="1120" height="270" rx="14"/>
     </clipPath>
-    <filter id="winShadow" x="-10%" y="-10%" width="120%" height="140%">
-      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000000" flood-opacity="0.55"/>
-    </filter>
   </defs>
 
   <style>
@@ -44,38 +20,33 @@
     @keyframes show { to { opacity: 1; } }
     .cursor { animation: blink 1.05s steps(1) infinite; }
     @keyframes blink { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
-    .crt { animation: crtMove 1.2s linear infinite; }
-    @keyframes crtMove { from { transform: translateY(0); } to { transform: translateY(4px); } }
   </style>
 
-  <rect width="1200" height="340" fill="url(#bg)"/>
-  <rect x="0" y="0" width="1200" height="340" fill="url(#bgGrid)"/>
-  <circle cx="1050" cy="30" r="300" fill="url(#ambient)"/>
+  <rect width="1200" height="340" fill="#000000"/>
+  <rect width="1200" height="340" fill="url(#bgGrid)"/>
 
-  <rect x="40" y="30" width="1120" height="270" rx="14" fill="#0a101d" filter="url(#winShadow)"/>
+  <rect x="40" y="30" width="1120" height="270" rx="14" fill="#070707"/>
 
   <g clip-path="url(#winClip)">
-    <rect x="40" y="30" width="1120" height="270" fill="#0a101d"/>
-    <rect x="40" y="30" width="1120" height="36" fill="url(#titlebar)"/>
-    <line x1="40" y1="66" x2="1160" y2="66" stroke="#1e2a44" stroke-width="1"/>
+    <rect x="40" y="30" width="1120" height="270" fill="#070707"/>
+    <rect x="40" y="30" width="1120" height="36" fill="#121212"/>
+    <line x1="40" y1="66" x2="1160" y2="66" stroke="#262626" stroke-width="1"/>
 
-    <circle cx="64" cy="48" r="6" fill="#ff5f56"/>
-    <circle cx="84" cy="48" r="6" fill="#ffbd2e"/>
-    <circle cx="104" cy="48" r="6" fill="#27c93f"/>
-    <text x="600" y="53" text-anchor="middle" font-family="'Cascadia Code','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#7d8aa8">swaggy04@github: ~ - zsh</text>
+    <circle cx="64" cy="48" r="6" fill="#3a3a3a"/>
+    <circle cx="84" cy="48" r="6" fill="#4a4a4a"/>
+    <circle cx="104" cy="48" r="6" fill="#5a5a5a"/>
+    <text x="600" y="53" text-anchor="middle" font-family="'Cascadia Code','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#8b949e">swaggy04@github: ~ - zsh</text>
 
-    <g font-family="'Cascadia Code','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#e6f1ff">
-      <text class="l1" x="76" y="98"><tspan fill="#7de2ff">swaggy04@github</tspan><tspan fill="#3fb950">:~$</tspan><tspan fill="#e6f1ff"> whoami</tspan></text>
-      <text class="l2" x="76" y="128" fill="#d7e6ff">Samanwit :: Full-Stack Engineer :: AI Builder</text>
-      <text class="l3" x="76" y="162"><tspan fill="#7de2ff">swaggy04@github</tspan><tspan fill="#3fb950">:~$</tspan><tspan fill="#e6f1ff"> cat stack.json</tspan></text>
-      <text class="l4" x="76" y="192" fill="#9be7c4">{ "frontend": "Next.js / React / TS", "backend": "Node.js / Postgres / Prisma", "ai": true }</text>
-      <text class="l5" x="76" y="226"><tspan fill="#7de2ff">swaggy04@github</tspan><tspan fill="#3fb950">:~$</tspan><tspan fill="#e6f1ff"> ./build --beyond-crud</tspan></text>
-      <text class="l6" x="76" y="256" fill="#ffd580">[OK] build complete - chasing the next engineering challenge...</text>
-      <text class="l7" x="76" y="286"><tspan fill="#7de2ff">swaggy04@github</tspan><tspan fill="#3fb950">:~$</tspan><tspan fill="#e6f1ff"> </tspan><tspan class="cursor" fill="#7de2ff">█</tspan></text>
+    <g font-family="'Cascadia Code','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#e6edf3">
+      <text class="l1" x="76" y="98"><tspan fill="#58a6ff">swaggy04@github</tspan><tspan fill="#3fb950">:~$</tspan><tspan fill="#e6edf3"> whoami</tspan></text>
+      <text class="l2" x="76" y="128" fill="#9da7b3">Samanwit :: Full-Stack Engineer :: AI Builder</text>
+      <text class="l3" x="76" y="162"><tspan fill="#58a6ff">swaggy04@github</tspan><tspan fill="#3fb950">:~$</tspan><tspan fill="#e6edf3"> cat stack.json</tspan></text>
+      <text class="l4" x="76" y="192" fill="#79c0ff">{ "frontend": "Next.js / React / TS", "backend": "Node.js / Postgres / Prisma", "ai": true }</text>
+      <text class="l5" x="76" y="226"><tspan fill="#58a6ff">swaggy04@github</tspan><tspan fill="#3fb950">:~$</tspan><tspan fill="#e6edf3"> ./build --beyond-crud</tspan></text>
+      <text class="l6" x="76" y="256" fill="#3fb950">[OK] build complete - chasing the next engineering challenge...</text>
+      <text class="l7" x="76" y="286"><tspan fill="#58a6ff">swaggy04@github</tspan><tspan fill="#3fb950">:~$</tspan><tspan fill="#e6edf3"> </tspan><tspan class="cursor" fill="#3fb950">█</tspan></text>
     </g>
-
-    <rect class="crt" x="40" y="26" width="1120" height="274" fill="url(#crt)"/>
   </g>
 
-  <rect x="40" y="30" width="1120" height="270" rx="14" fill="none" stroke="url(#winStroke)" stroke-width="1.5"/>
+  <rect x="40" y="30" width="1120" height="270" rx="14" fill="none" stroke="#2a2a2a" stroke-width="1.5"/>
 </svg>
