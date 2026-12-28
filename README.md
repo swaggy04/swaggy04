@@ -1,6 +1,10 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/swaggy04/swaggy04/main/assets/banner.svg?v=7" width="100%" alt="Terminal Boot — Samanwit (swaggy04)" />
+  <img src="https://raw.githubusercontent.com/swaggy04/swaggy04/main/assets/banner.jpg?v=1" width="100%" alt="Swagat Samanwit Padhi — coding desk" />
 </div>
+
+<h1 align="center">Hey 🧑‍💻 I'm Swagat Samanwit Padhi</h1>
+
+---
 
 ## `$ ./status.sh`
 
@@ -22,7 +26,7 @@ $ ./status.sh
 $ cat ~/about.md
 
 # whoami
-name      : Samanwit
+name      : Swagat Samanwit Padhi
 alias     : swaggy04
 role      : Full-Stack Engineer / AI Builder
 
