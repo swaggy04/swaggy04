@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="96" viewBox="0 0 800 96" role="img" aria-label="GitHub achievements: Repositories 24, Commits 685, Pull Requests 59, Stars 4, Followers 7, Experience 5, MultiLanguage 10 points">
+  <style>
+    text { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  </style>
+  <rect width="800" height="96" rx="12" fill="#0d1117"/>
+  <g fill="#0d1117" stroke="#21262d" stroke-width="1">
+    <rect x="12" y="12" width="104" height="72" rx="10"/>
+    <rect x="124" y="12" width="104" height="72" rx="10"/>
+    <rect x="236" y="12" width="104" height="72" rx="10"/>
+    <rect x="348" y="12" width="104" height="72" rx="10"/>
+    <rect x="460" y="12" width="104" height="72" rx="10"/>
+    <rect x="572" y="12" width="104" height="72" rx="10"/>
+    <rect x="684" y="12" width="104" height="72" rx="10"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="64" y="38" font-size="10.5" fill="#8b949e">Repositories</text>
+    <text x="176" y="38" font-size="10.5" fill="#8b949e">Commits</text>
+    <text x="288" y="38" font-size="10.5" fill="#8b949e">Pull Requests</text>
+    <text x="400" y="38" font-size="10.5" fill="#8b949e">Stars</text>
+    <text x="512" y="38" font-size="10.5" fill="#8b949e">Followers</text>
+    <text x="624" y="38" font-size="10.5" fill="#8b949e">Experience</text>
+    <text x="736" y="38" font-size="10.5" fill="#8b949e">MultiLanguage</text>
+
+    <text x="64" y="63" font-size="17" font-weight="600" fill="#e6edf3">24<tspan dx="3" font-size="10" font-weight="400" fill="#6e7681">pts</tspan></text>
+    <text x="176" y="63" font-size="17" font-weight="600" fill="#e6edf3">685<tspan dx="3" font-size="10" font-weight="400" fill="#6e7681">pts</tspan></text>
+    <text x="288" y="63" font-size="17" font-weight="600" fill="#e6edf3">59<tspan dx="3" font-size="10" font-weight="400" fill="#6e7681">pts</tspan></text>
+    <text x="400" y="63" font-size="17" font-weight="600" fill="#e6edf3">4<tspan dx="3" font-size="10" font-weight="400" fill="#6e7681">pts</tspan></text>
+    <text x="512" y="63" font-size="17" font-weight="600" fill="#e6edf3">7<tspan dx="3" font-size="10" font-weight="400" fill="#6e7681">pts</tspan></text>
+    <text x="624" y="63" font-size="17" font-weight="600" fill="#e6edf3">5<tspan dx="3" font-size="10" font-weight="400" fill="#6e7681">pts</tspan></text>
+    <text x="736" y="63" font-size="17" font-weight="600" fill="#e6edf3">10<tspan dx="3" font-size="10" font-weight="400" fill="#6e7681">pts</tspan></text>
+  </g>
+</svg>

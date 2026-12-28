@@ -4,176 +4,68 @@
 
 <h1 align="center">Hey 🧑‍💻 I'm Swagat Samanwit Padhi</h1>
 
----
+<p align="center">
+  Full-Stack Engineer &nbsp;·&nbsp; AI Builder &nbsp;·&nbsp; building beyond CRUD
+</p>
 
-## `$ ./status.sh`
-
-```text
-$ ./status.sh
-
-[●] FOCUS  ::  AI-powered SaaS • scalable backends • clean APIs
-[>] MODE   ::  build() -> break() -> learn() -> ship()
-[>] OPEN   ::  collaborations • open source • new opportunities
-```
-
----
-
-## `$ cat ~/about.md`
-
-<img src="https://raw.githubusercontent.com/swaggy04/swaggy04/main/assets/about.svg?v=1" width="100%" alt="Terminal About" />
-
-```text
-$ cat ~/about.md
-
-# whoami
-name      : Swagat Samanwit Padhi
-alias     : swaggy04
-role      : Full-Stack Engineer / AI Builder
-
-# current_focus
-building  : full-stack apps with Next.js, Node.js, PostgreSQL,
-            Prisma & AI integrations
-learning  : Backend Engineering, API Design, Docker, CI/CD,
-            System Design & AI Agents
-open_to   : Open Source, AI-powered SaaS products & scalable
-            backend systems
-ask_me    : React, Next.js, TypeScript, Node.js, Express,
-            PostgreSQL, Prisma, REST APIs & Full-Stack Development
-help_with : Distributed Systems, System Design, Cloud Architecture
-            & Kubernetes
-
-# fun_fact
-I build beyond CRUD — AI-powered apps, scalable backends, and
-always chasing the next engineering challenge.
-```
-
-```ts
-const samanwit = {
-  alias: "swaggy04",
-  role: "Full-Stack Engineer",
-  focus: "AI Builder",
-  stack: ["Next.js", "Node.js", "PostgreSQL", "Prisma", "TypeScript"],
-  learning: ["System Design", "Kubernetes", "AI Agents", "Docker"],
-  motto: "build() -> break() -> learn() -> ship()",
-  build: () => "beyond CRUD",
-} as const;
-```
+<p align="center">
+  <a href="https://linkedin.com/in/samanwits">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://x.com/litan3104">X</a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/_swagats__">Instagram</a> &nbsp;·&nbsp;
+  <a href="mailto:litan3104@gmail.com">Email</a>
+</p>
 
 ---
 
-## `$ cat socials.txt`
+<h3 align="center">about</h3>
 
-<pre>
-$ cat socials.txt
-
-  [linkedin]   <a href="https://linkedin.com/in/samanwits">linkedin.com/in/samanwits</a>
-  [x]          <a href="https://x.com/litan3104">x.com/litan3104</a>
-  [instagram]  <a href="https://instagram.com/_swagats__">instagram.com/_swagats__</a>
-  [email]      <a href="mailto:litan3104@gmail.com">litan3104@gmail.com</a>
-
-$ echo "open to collaborations & new opportunities" █
-</pre>
+<p align="center">
+  I build AI-powered SaaS, scalable backends and clean APIs with Next.js, Node.js, PostgreSQL, Prisma &amp; TypeScript.<br/>
+  Currently learning system design, Kubernetes, Docker, CI/CD &amp; AI agents — open to open source and backend-heavy collaborations.<br/>
+  Ask me about React, Next.js, TypeScript, Node.js, Express, PostgreSQL, Prisma &amp; REST APIs.
+</p>
 
 ---
 
-## `$ tree ~/stack/`
+<h3 align="center">stack</h3>
 
-<img src="https://raw.githubusercontent.com/swaggy04/swaggy04/main/assets/skills.svg?v=1" width="100%" alt="Terminal Skills" />
-
-```text
-$ tree ~/stack/
-
-~/stack/
-├── languages/
-│   ├── TypeScript
-│   ├── JavaScript
-│   ├── Go
-│   ├── Java
-│   └── C
-├── frontend/
-│   ├── React
-│   ├── Next.js
-│   ├── React Router
-│   ├── React Query
-│   ├── React Hook Form
-│   └── Redux
-├── backend/
-│   ├── Node.js
-│   ├── Express
-│   ├── tRPC
-│   ├── Socket.io
-│   ├── JWT
-│   └── Nodemon
-├── databases-and-orm/
-│   ├── PostgreSQL
-│   ├── MySQL
-│   ├── MongoDB
-│   └── Prisma
-└── cloud-devops-tools/
-    ├── Docker
-    ├── AWS
-    ├── Vercel
-    ├── Netlify
-    ├── GitHub Actions
-    ├── Git / GitHub / GitLab
-    ├── Postman
-    ├── PNPM
-    ├── Figma
-    ├── Framer
-    └── Canva
-```
+<p align="center">
+  <b>languages</b> &nbsp; TypeScript · JavaScript · Go · Java · C<br/>
+  <b>frontend</b> &nbsp; React · Next.js · React Router · React Query · React Hook Form · Redux<br/>
+  <b>backend</b> &nbsp; Node.js · Express · tRPC · Socket.io · JWT · Nodemon<br/>
+  <b>data</b> &nbsp; PostgreSQL · MySQL · MongoDB · Prisma<br/>
+  <b>cloud</b> &nbsp; Docker · AWS · Vercel · Netlify · GitHub Actions · Git · GitHub · GitLab<br/>
+  <b>tools</b> &nbsp; Postman · PNPM · Figma · Framer · Canva
+</p>
 
 ---
 
-## `$ gh stat --user swaggy04`
-
-<img src="https://ryme.md/api/render/terminal-github-stats?u=swaggy04&bg=0a0a0b&fg=e7e7ea&accent=4ade80&muted=5a5a64&dur=12" width="100%" alt="Terminal GitHub Stats" />
-
-## `$ git log --stat`
+<h3 align="center">stats</h3>
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=swaggy04&bg_color=0a0a0b&title_color=4ade80&text_color=e7e7ea&icon_color=4ade80&border_color=2a2a2a&include_all_commits=true&show_icons=true&rank_icon=github" height="180" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com/?user=swaggy04&background=0A0A0B&border=2A2A2A&stroke=2A2A2A&ring=4ADE80&fire=4ADE80&currStreakNum=E7E7EA&sideNums=E7E7EA&currStreakLabel=4ADE80&sideLabels=9DA7B3&dates=5A5A64" height="180" alt="GitHub streak" />
+  <img src="https://github-readme-stats.shion.dev/api?username=swaggy04&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9&icon_color=4ade80&hide_border=true&include_all_commits=true&show_icons=true&rank_icon=github&hide=issues,contribs" height="165" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=swaggy04&background=0D1117&border=0D1117&stroke=30363D&ring=4ADE80&fire=4ADE80&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=9DA7B3&sideLabels=9DA7B3&dates=5A5A64&hide_border=true" height="165" alt="GitHub streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=swaggy04&bg_color=0a0a0b&title_color=4ade80&text_color=e7e7ea&border_color=2a2a2a&layout=compact&langs_count=10&include_all_commits=true" height="180" alt="Top languages" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=swaggy04&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9&hide_border=true&layout=compact&langs_count=5&include_all_commits=true" height="165" alt="Top languages" />
 </div>
 
-<br/>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=swaggy04&bg_color=0d1117&color=9da7b3&line=4ade80&point=4ade80&area=true&area_color=4ade80&hide_border=true&hide_title=true" width="100%" alt="Activity graph" />
+</div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=swaggy04&bg_color=0a0a0b&color=e7e7ea&line=4ade80&point=4ade80&area=true&area_color=4ade80&hide_border=true&custom_title=%24%20git%20log%20--graph" width="100%" alt="Activity graph" />
+  <img src="https://raw.githubusercontent.com/swaggy04/swaggy04/main/assets/achievements.svg?v=1" width="100%" alt="GitHub achievements" />
 </div>
 
 ---
 
-## `$ cat achievements.log`
-
-<div align="center">
-  <img src="https://trophy.ryglcloud.net/?username=swaggy04&theme=darkhub&no-frame=true&no-bg=false&margin-w=8&column=7" width="100%" alt="GitHub trophies" />
-</div>
-
----
-
-## `$ exit`
-
-<img src="https://raw.githubusercontent.com/swaggy04/swaggy04/main/assets/footer.svg?v=1" width="100%" alt="Terminal Footer" />
-
-<pre>
-$ echo "Got an idea? Let's build something great together."
-Got an idea? Let's build something great together.
-
-$ connect --linkedin <a href="https://linkedin.com/in/samanwits">linkedin.com/in/samanwits</a>
-$ mail    --to       <a href="mailto:litan3104@gmail.com">litan3104@gmail.com</a>
-
-$ exit
-logout
-</pre>
+<p align="center">
+  <sub>build() → break() → learn() → ship()</sub>
+</p>
 
 <!--
-## `$ ./snake.sh`
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swaggy04/swaggy04/output/github-snake-dark.svg" />
