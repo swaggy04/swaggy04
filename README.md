@@ -29,26 +29,21 @@
 
 <h3 align="center">stack</h3>
 
-<p align="center">
-  <b>languages</b> &nbsp; TypeScript · JavaScript · Go · Java · C<br/>
-  <b>frontend</b> &nbsp; React · Next.js · React Router · React Query · React Hook Form · Redux<br/>
-  <b>backend</b> &nbsp; Node.js · Express · tRPC · Socket.io · JWT · Nodemon<br/>
-  <b>data</b> &nbsp; PostgreSQL · MySQL · MongoDB · Prisma<br/>
-  <b>cloud</b> &nbsp; Docker · AWS · Vercel · Netlify · GitHub Actions · Git · GitHub · GitLab<br/>
-  <b>tools</b> &nbsp; Postman · PNPM · Figma · Framer · Canva
-</p>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/swaggy04/swaggy04/main/assets/stack.svg?v=1" width="100%" alt="Tech stack" />
+</div>
 
 ---
 
 <h3 align="center">stats</h3>
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=swaggy04&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9&icon_color=4ade80&hide_border=true&include_all_commits=true&show_icons=true&rank_icon=github&hide=issues,contribs" height="165" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com/?user=swaggy04&background=0D1117&border=0D1117&stroke=30363D&ring=4ADE80&fire=4ADE80&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=9DA7B3&sideLabels=9DA7B3&dates=5A5A64&hide_border=true" height="165" alt="GitHub streak" />
+  <img src="https://github-readme-stats.shion.dev/api?username=swaggy04&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9&icon_color=4ade80&hide_border=true&include_all_commits=true&show_icons=true&rank_icon=github&hide=issues,contribs" height="140" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=swaggy04&background=0D1117&border=0D1117&stroke=30363D&ring=4ADE80&fire=4ADE80&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=9DA7B3&sideLabels=9DA7B3&dates=5A5A64&hide_border=true" height="140" alt="GitHub streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=swaggy04&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9&hide_border=true&layout=compact&langs_count=5&include_all_commits=true" height="165" alt="Top languages" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=swaggy04&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9&hide_border=true&layout=compact&langs_count=5&include_all_commits=true" height="140" alt="Top languages" />
 </div>
 
 <div align="center">
