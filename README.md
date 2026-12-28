@@ -19,11 +19,9 @@
 
 <h3 align="center">about</h3>
 
-<p align="center">
-  I build AI-powered SaaS, scalable backends and clean APIs with Next.js, Node.js, PostgreSQL, Prisma &amp; TypeScript.<br/>
-  Currently learning system design, Kubernetes, Docker, CI/CD &amp; AI agents — open to open source and backend-heavy collaborations.<br/>
-  Ask me about React, Next.js, TypeScript, Node.js, Express, PostgreSQL, Prisma &amp; REST APIs.
-</p>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/swaggy04/swaggy04/main/assets/about.svg?v=1" width="100%" alt="About Swagat Samanwit Padhi" />
+</div>
 
 ---
 
